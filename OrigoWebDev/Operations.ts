@@ -1,0 +1,53 @@
+namespace Data {
+export enum DBGetOperations {
+	CompanyList,
+	LocationList,
+	RoleList,
+	UserList,
+	UserData,
+	UserListFullName,
+	UserListNoOwner,
+	UserListOwner,
+	WorkHours,
+	MeetingList,
+	HolidayReqUser,
+	HolidayReqList,
+	CalendarEntries,
+	CheckInEntries,
+	None
+}
+
+export enum DBSetOperations {
+	CreateCompany,
+	CreateLocation,
+	CreateRole,
+	CreateUser,
+	CreateWorkingHours,
+	CreateMeeting,
+	CreateHolidayReq,
+	CreateShift,
+	SelectWorkCompany,
+	UpdateLocation,
+	UpdateRole,
+	UpdateUser,
+	UpdateUserFull,
+	UpdatePassword,
+	UpdateWorkingHours,
+	UpdateMeeting,
+	UpdateHolidayReq,
+	ApproveRequest,
+	RejectRequest,
+	UpdateShift,
+	DeleteCompany,
+	DeleteLocation,
+	DeleteMeeting,
+	DeleteHolidayReq,
+	DeleteSubRequest,
+	DeleteShift,
+	CreateRegistration,
+	DeleteRegistration,
+	SubmitCheckin,
+	CreateTemplate,
+	None
+}
+}

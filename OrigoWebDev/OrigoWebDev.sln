@@ -1,0 +1,104 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32407.343
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "HTML", "HTML", "{4992FC27-CC5B-426F-B900-8659EFB8E3F5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CSS", "CSS", "{5977A9E7-FF1B-40C4-AF9F-4D84C0600981}"
+	ProjectSection(SolutionItems) = preProject
+		..\Xampp\htdocs\css\calendar.css = ..\Xampp\htdocs\css\calendar.css
+		..\Xampp\htdocs\css\style.css = ..\Xampp\htdocs\css\style.css
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "JS", "JS", "{563C778B-97AB-4624-A7B4-EC5631540373}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\..\Origo\Xampp\htdocs\firebase-messaging-sw.js = ..\..\..\Origo\Xampp\htdocs\firebase-messaging-sw.js
+		..\..\..\Origo\Xampp\htdocs\js\Notification.js = ..\..\..\Origo\Xampp\htdocs\js\Notification.js
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TS", "TS", "{1BC7E4F9-5242-43AD-90BD-6BD930A38F54}"
+	ProjectSection(SolutionItems) = preProject
+		compile.bat = compile.bat
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "general", "general", "{CB8647A1-C74F-455C-BFAA-122158C7B8DE}"
+	ProjectSection(SolutionItems) = preProject
+		CalendarManager.ts = CalendarManager.ts
+		DataOperations.ts = DataOperations.ts
+		DOMHandlers.ts = DOMHandlers.ts
+		Enums.ts = Enums.ts
+		Operations.ts = Operations.ts
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "base", "base", "{7B80CD1C-A1F3-42D2-BB33-EF6AE8061729}"
+	ProjectSection(SolutionItems) = preProject
+		..\Xampp\htdocs\header.php = ..\Xampp\htdocs\header.php
+		..\Xampp\htdocs\homepage.php = ..\Xampp\htdocs\homepage.php
+		..\Xampp\htdocs\index.php = ..\Xampp\htdocs\index.php
+		..\Xampp\htdocs\logout.php = ..\Xampp\htdocs\logout.php
+		..\Xampp\htdocs\response_to_login.php = ..\Xampp\htdocs\response_to_login.php
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "admin", "admin", "{74016B87-5637-4BD3-8287-484685B33E17}"
+	ProjectSection(SolutionItems) = preProject
+		..\Xampp\htdocs\company_management.php = ..\Xampp\htdocs\company_management.php
+		..\Xampp\htdocs\location_management.php = ..\Xampp\htdocs\location_management.php
+		..\Xampp\htdocs\role_management.php = ..\Xampp\htdocs\role_management.php
+		..\Xampp\htdocs\user_management.php = ..\Xampp\htdocs\user_management.php
+		..\Xampp\htdocs\work_hours.php = ..\Xampp\htdocs\work_hours.php
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "manager", "manager", "{8AEABE34-4A47-4F9B-BDFC-F4ECE0BFE6C9}"
+	ProjectSection(SolutionItems) = preProject
+		..\Xampp\htdocs\holiday_approval.php = ..\Xampp\htdocs\holiday_approval.php
+		..\Xampp\htdocs\meetings.php = ..\Xampp\htdocs\meetings.php
+		..\Xampp\htdocs\report.php = ..\Xampp\htdocs\report.php
+		..\Xampp\htdocs\schedule.php = ..\Xampp\htdocs\schedule.php
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "user", "user", "{1BA4C85F-CEAA-411E-B956-547C3906D65F}"
+	ProjectSection(SolutionItems) = preProject
+		..\Xampp\htdocs\calendar.php = ..\Xampp\htdocs\calendar.php
+		..\Xampp\htdocs\check_in_out.php = ..\Xampp\htdocs\check_in_out.php
+		..\Xampp\htdocs\holiday_request.php = ..\Xampp\htdocs\holiday_request.php
+		..\Xampp\htdocs\personal_data.php = ..\Xampp\htdocs\personal_data.php
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PHP", "PHP", "{52D081FD-5EFC-4693-B051-8AC326220D4A}"
+	ProjectSection(SolutionItems) = preProject
+		..\Xampp\htdocs\php\core.php = ..\Xampp\htdocs\php\core.php
+		..\Xampp\htdocs\php\db_access.php = ..\Xampp\htdocs\php\db_access.php
+		..\Xampp\htdocs\php\db_connect.php = ..\Xampp\htdocs\php\db_connect.php
+		..\Xampp\htdocs\php\db_rules.php = ..\Xampp\htdocs\php\db_rules.php
+		..\Xampp\htdocs\php\db_update.php = ..\Xampp\htdocs\php\db_update.php
+		..\Xampp\htdocs\php\notify.php = ..\Xampp\htdocs\php\notify.php
+		..\Xampp\htdocs\php\operations.php = ..\Xampp\htdocs\php\operations.php
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DEV", "DEV", "{8EC22B3B-3AA3-4A78-A4C1-A7606783ED84}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\..\Origo\Xampp\htdocs\test.php = ..\..\..\Origo\Xampp\htdocs\test.php
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CONFIG", "CONFIG", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		Operations.txt = Operations.txt
+		..\OrigoCLI\OrigoCLI\x64\settings.xml = ..\OrigoCLI\OrigoCLI\x64\settings.xml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CB8647A1-C74F-455C-BFAA-122158C7B8DE} = {1BC7E4F9-5242-43AD-90BD-6BD930A38F54}
+		{7B80CD1C-A1F3-42D2-BB33-EF6AE8061729} = {4992FC27-CC5B-426F-B900-8659EFB8E3F5}
+		{74016B87-5637-4BD3-8287-484685B33E17} = {4992FC27-CC5B-426F-B900-8659EFB8E3F5}
+		{8AEABE34-4A47-4F9B-BDFC-F4ECE0BFE6C9} = {4992FC27-CC5B-426F-B900-8659EFB8E3F5}
+		{1BA4C85F-CEAA-411E-B956-547C3906D65F} = {4992FC27-CC5B-426F-B900-8659EFB8E3F5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {979D5394-E4D5-4281-9DDA-3A5FAE8BC76B}
+	EndGlobalSection
+EndGlobal
